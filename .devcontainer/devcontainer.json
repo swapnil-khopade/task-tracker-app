@@ -1,0 +1,12 @@
+{
+  "name": "Task App",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-spring-boot",
+        "vscjava.vscode-maven"
+      ]
+    }
+  }
+}
